@@ -2,7 +2,7 @@
 
 When the bot starts a newer version than before (after an automatic or a manual upgrade), it sends one DM to each server owner and administrator, listing the servers it applies to, with the release notes.
 
-## Where the release notes come from
+## Where the notes come from
 
 - From GitHub, when the [auto-updater](Automatic-Updates) installed it (left in `data/update-notice.json`).
 - Otherwise from `CHANGES.md` in the release archive.
